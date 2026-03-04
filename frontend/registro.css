@@ -1,0 +1,172 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   VARIABLES
+========================= */
+:root {
+    --primary: #1e293b;
+    --accent: #6b21a8;        /* tono elegante tipo vino */
+    --accent-hover: #581c87;
+    --background: #f1f5f9;
+    --white: #ffffff;
+    --border: #e2e8f0;
+    --text-light: #64748b;
+    --error: #dc2626;
+    --success: #15803d;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+.registro-container {
+    background: var(--white);
+    padding: 50px 40px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.06),
+        0 10px 20px rgba(0, 0, 0, 0.04);
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* =========================
+   TITULO
+========================= */
+.registro-container h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--primary);
+    letter-spacing: 0.5px;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* INPUTS */
+form input {
+    padding: 14px 15px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    font-size: 14px;
+    background-color: #f9fafb;
+    transition: all 0.25s ease;
+}
+
+form input:focus {
+    outline: none;
+    border-color: var(--accent);
+    background-color: var(--white);
+    box-shadow: 0 0 0 3px rgba(107, 33, 168, 0.15);
+}
+
+/* BOTÓN */
+form button {
+    margin-top: 5px;
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+    background: var(--accent);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+form button:hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+}
+
+form button:active {
+    transform: translateY(0);
+}
+
+/* =========================
+   MENSAJES
+========================= */
+#regMsg {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Si agregas clases desde JS */
+.success {
+    color: var(--success);
+}
+
+.error {
+    color: var(--error);
+}
+
+/* =========================
+   LINK LOGIN
+========================= */
+.registro-container p {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+.registro-container a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.registro-container a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   ANIMACIÓN
+========================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 480px) {
+    .registro-container {
+        padding: 35px 25px;
+    }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Biblioteca</title>
+  <link rel="stylesheet" href="./dashboard.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h2 id="saludo"></h2>
+      <button class="logout-btn" onclick="cerrarSesion()">Cerrar sesión</button>
+    </div>
+
+    <!-- Navegación -->
+    <div class="tabs">
+      <button onclick="mostrarSeccion('libros')" class="tab-btn">📚 Libros</button>
+      <button onclick="mostrarSeccion('prestamos')" class="tab-btn">📖 Préstamos</button>
+    </div>
+
+    <!-- ================= LIBROS ================= -->
+    <div id="seccion-libros">
+
+      <div class="card form-card">
+        <h3>Agregar Libro</h3>
+        <form id="formLibro">
+          <input type="text" id="titulo" placeholder="Título" required>
+          <input type="text" id="autor" placeholder="Autor" required>
+          <input type="number" id="precio" placeholder="Precio" required>
+          <input type="number" id="stock" placeholder="Stock disponible" required>
+          <button type="submit">Agregar Libro</button>
+        </form>
+      </div>
+
+      <h3>Libros Disponibles</h3>
+      <div id="listaLibros" class="grid"></div>
+
+    </div>
+
+    <!-- ================= PRESTAMOS ================= -->
+    <div id="seccion-prestamos" style="display:none;">
+      <h3>Préstamos Realizados</h3>
+      <div id="listaPrestamos" class="grid"></div>
+    </div>
+
+  </div>
+
+  <script src="./js/dashboard.js"></script>
+</body>
+</html>
